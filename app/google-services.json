@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "309132701953",
+    "project_id": "galerie-ca5ed",
+    "storage_bucket": "galerie-ca5ed.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309132701953:android:7fb70373cefc5ef213ab00",
+        "android_client_info": {
+          "package_name": "com.example.galerie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoO1PMYGTcbWN-gZD4LEtRSA19aUG9fg8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
